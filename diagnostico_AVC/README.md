@@ -74,5 +74,3 @@ Consultas SQL realizadas para responder perguntas como:
 
 ---
 
-## 📂 Organização do Projeto
-
