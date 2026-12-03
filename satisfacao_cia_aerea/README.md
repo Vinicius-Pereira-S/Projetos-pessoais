@@ -20,6 +20,8 @@ A premissa central do projeto: nem todo fator relevante é um fator **acionável
 
 ## 🗂️ Fonte dos Dados
 
+Dataset presente na pasta 'dados' neste repositório.
+
 Dataset público do Kaggle: **129.880 respostas de passageiros**, 22 colunas, cobrindo perfil do cliente, dados operacionais do voo e 13 avaliações de serviço (notas de 0 a 5 dadas pelo próprio passageiro).
 
 - **Variável alvo (`satisfaction`)**: booleana, 56,6% insatisfeitos vs. 43,4% satisfeitos.
@@ -133,7 +135,7 @@ O dashboard foi construído no Power BI em 5 páginas, cada uma respondendo a um
 
 ## 📁 Arquivo
 
-O arquivo `.pbix` com o dashboard completo está disponível neste repositório.
+O arquivo `.pbix` com o dashboard completo está disponível neste repositório OU [Clique aqui para baixar o arquivo .pbix](./Satisfacao_Empresa_Aerea.pbix).
 
 ---
 
